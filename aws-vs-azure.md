@@ -3,6 +3,7 @@ AWS 与 Azure 云服务对比：核心区别与选型指南
 AWS（Amazon Web Services）和 Microsoft Azure 是全球主流的云计算平台，广泛应用于网站托管、应用部署、数据库管理和企业 IT 基础设施建设。两者都提供弹性计算、云存储和网络服务，但在产品生态与应用场景方面存在一定差异。
 
 一、AWS 与 Azure 核心服务对比
+
 服务类型	 AWS	           Microsoft Azure
 云服务器	Amazon EC2	     Azure Virtual Machines
 对象存储	Amazon S3	       Azure Blob Storage
