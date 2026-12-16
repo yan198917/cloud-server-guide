@@ -6,6 +6,10 @@ Cloud infrastructure is not only about CPU and memory. Server region, network qu
 
 For developers and teams working across different regions, [BaseCloud](https://www.basecloud.cc/?utm_source=githubD&utm_medium=directory&utm_campaign=seo) provides access to mainstream cloud platforms including AWS, Microsoft Azure, Google Cloud, Alibaba Cloud, and Tencent Cloud.
 
+## 部署与迁移指南
+
+- [网站迁移前如何验证新 VPS](test-new-vps-before-dns-cutover.md)
+
 ## Choosing a Cloud Platform
 
 Different cloud platforms are suitable for different workloads and deployment regions.
